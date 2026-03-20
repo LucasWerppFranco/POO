@@ -1,10 +1,17 @@
 package br.com.notebook.model;
+package br.com.notebook.model;
 
 public class Notebook {
 
     private String processador;
     private String armazenamento;
     private String os;
+
+    public Notebook(String processador, String armazenamento, String os) {
+        this.atualizarProcessador(processador);
+        this.atualizarArmazenamento(armazenamento);
+        this.instalarSistemaOperacional(os);
+    }
 
     public void atualizarProcessador(String novoProcessador) {
         if (novoProcessador != null && !novoProcessador.isEmpty()) {

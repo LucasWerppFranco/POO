@@ -9,8 +9,8 @@ public class MainSystem {
 
         Scanner scanner = new Scanner(System.in);
 
-        Notebook myNotebook = new Notebook();
-        Notebook yourNotebook = new Notebook();
+        Notebook myNotebook = new Notebook("Intel i5", "500GB", "Linux");
+        Notebook yourNotebook = new Notebook("AMD Ryzen 5", "1TB", "Windows 10");
 
         int opcao;
 
@@ -31,14 +31,6 @@ public class MainSystem {
             switch (opcao) {
 
                 case 1:
-                    myNotebook.atualizarProcessador("Intel i7 Core");
-                    myNotebook.atualizarArmazenamento("1TB");
-                    myNotebook.instalarSistemaOperacional("Arch Linux");
-
-                    yourNotebook.atualizarProcessador("AMD Ryzen 7 5700");
-                    yourNotebook.atualizarArmazenamento("500GB");
-                    yourNotebook.instalarSistemaOperacional("Windows 11");
-
                     System.out.println("\n--- Saída de dados: Notebooks ---");
 
                     System.out.println("Meu notebook:");
